@@ -35,6 +35,7 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
+<<<<<<< HEAD
 *1. grep
 Function: grep is used to search for specific text patterns inside files.
 Why it's essential: It helps engineers quickly find information in large files quickly.
@@ -42,10 +43,22 @@ Why it's essential: It helps engineers quickly find information in large files q
 2. chmod
 Function: chmod is used to change file permissions.
 Why it's essential: It is important for controlling access and system security.*
+=======
+*1.grep*
+*Function: grep is used to search for specific text patterns inside files.*
+*Why it's essential: It helps engineers quickly find information in large files quickly.*
+*2.chmod*
+*Function: chmod is used to change file permissions.*
+*Why it's essential: It is important for controlling access and system security.*
+>>>>>>> 8a10630 (Answer the question)
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
+<<<<<<< HEAD
 *Answer:
 
 After one and a half years in the ISNE program, I would advise new students to focus on understanding concepts instead of memorizing only the commands. If you understand how the commands work, that will help things a lot easier. Try to attend class and pay attention to what the professor says, that is the best way to understand the course. *
+=======
+*After one and a half years in the ISNE program, I would advise new students to focus on understanding concepts instead of memorizing only the commands. If you understand how the commands work, that will help things a lot easier. Try to attend class and pay attention to what the professor says, that is the best way to understand the course.*
+>>>>>>> 8a10630 (Answer the question)
